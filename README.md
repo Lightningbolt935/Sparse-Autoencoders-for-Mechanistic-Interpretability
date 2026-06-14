@@ -83,7 +83,7 @@ The primary SAE (λ = 8×10⁻⁴) was trained for 1500 steps:
 | 1000 | 0.047 | 261.3 | 1.000 |
 | 1400 | 0.028 | 227.4 | 1.000 |
 
-![Training curves](sparse-autoencoder-gpt2/sparse-autoencoder-gpt2/plots/01_training_curves.png)
+![Training curves](sparse-autoencoder-gpt2/plots/01_training_curves.png)
 
 ---
 
@@ -101,7 +101,7 @@ Swept λ across 5 orders of magnitude (1×10⁻⁴ → 5×10⁻³), each for 500
 
 As expected, increasing λ monotonically reduces L0 (sparser codes) at the cost of reconstruction fidelity — the canonical SAE tradeoff curve from Bricken et al. (2023).
 
-![Tradeoff curve](sparse-autoencoder-gpt2/sparse-autoencoder-gpt2/plots/02_lambda_tradeoff.png)
+![Tradeoff curve](sparse-autoencoder-gpt2/plots/02_lambda_tradeoff.png)
 
 ---
 
@@ -112,16 +112,16 @@ As expected, increasing λ monotonically reduces L0 (sparser codes) at the cost 
 - **Final reconstruction MSE:** 0.0283
 - **Explained variance:** 1.000
 
-![Frequency distribution](sparse-autoencoder-gpt2/sparse-autoencoder-gpt2/plots/03_activation_freq_dist.png)
-![Per-token L0](sparse-autoencoder-gpt2/sparse-autoencoder-gpt2/plots/06_per_token_l0.png)
+![Frequency distribution](sparse-autoencoder-gpt2/plots/03_activation_freq_dist.png)
+![Per-token L0](sparse-autoencoder-gpt2/plots/06_per_token_l0.png)
 
 ---
 
 ### Discovered Features
 
-![Feature showcase](sparse-autoencoder-gpt2/sparse-autoencoder-gpt2/plots/04_feature_showcase.png)
+![Feature showcase](sparse-autoencoder-gpt2/plots/04_feature_showcase.png)
 
-![Co-activation heatmap](sparse-autoencoder-gpt2/sparse-autoencoder-gpt2/plots/05_coactivation_heatmap.png)
+![Co-activation heatmap](sparse-autoencoder-gpt2/plots/05_coactivation_heatmap.png)
 
 ---
 
