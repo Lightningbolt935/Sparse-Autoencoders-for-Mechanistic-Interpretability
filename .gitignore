@@ -1,0 +1,7 @@
+checkpoints/
+plots_backup/
+checkpoints_backup/
+*.npy
+*.pt
+__pycache__/
+.DS_Store
